@@ -68,7 +68,7 @@ export default function HeroSection() {
     <section
       id="home"
       aria-label={Hero.labels.section}
-      className="relative isolate grid min-h-[75dvh] min-w-0 overflow-hidden bg-[#100b09] text-white sm:min-h-[calc(100dvh-var(--site-header-height,91px))] lg:min-h-[90vh]"
+      className="relative isolate grid min-h-[calc(55dvh+80px)] min-w-0 overflow-hidden bg-[#100b09] text-white sm:min-h-[calc(100dvh-var(--site-header-height,91px))] lg:min-h-[90vh]"
     >
       <Swiper
         ref={swiperRef}
@@ -155,7 +155,7 @@ export default function HeroSection() {
                     {/* Subtitle */}
                     <motion.div
                       variants={contentVariants}
-                      className="mb-6 flex items-center justify-center gap-3 lg:justify-end"
+                      className="mb-4 flex items-center justify-center gap-3 sm:mb-6 lg:justify-end"
                     >
                       <Flame
                         size={22}
@@ -182,7 +182,7 @@ export default function HeroSection() {
                     {/* Divider */}
                     <motion.div
                       variants={contentVariants}
-                      className="my-7 ml-auto h-[3px] w-24 bg-linear-to-r from-red-600 to-orange-500 max-lg:mx-auto"
+                      className="my-4 ml-auto h-[3px] w-24 bg-linear-to-r from-red-600 to-orange-500 max-lg:mx-auto sm:my-7"
                     />
 
                     {/* Description */}
