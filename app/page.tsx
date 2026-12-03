@@ -10,20 +10,16 @@ import FaqSection from "@/components/sections/FaqSection";
 import ContactSection from "@/components/sections/ContactSection";
 import Footer from "@/components/common/Footer";
 
-export default function Home() {
+function HomePageSections() {
   return (
     <div className="grid min-h-dvh grid-rows-[auto_1fr]">
       <Header />
       <main className="grid min-w-0">
-        <Suspense>
-          <HeroSection />
-        </Suspense>
-        
+        <HeroSection />
+
         <AboutSection />
 
-        <Suspense>
-          <ServicesSection />
-        </Suspense>
+        <ServicesSection />
 
         <WhyChooseUsSection />
 
@@ -40,4 +36,12 @@ export default function Home() {
       <Footer />
     </div>
   );
+}
+
+export default function HomePage() {
+  return (
+    <Suspense>
+      <HomePageSections />
+    </Suspense>
+  )
 }
