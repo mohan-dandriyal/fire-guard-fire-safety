@@ -1,0 +1,690 @@
+{
+  "common": {
+    "brand": {
+      "name": "FireGuard",
+      "homeUrl": "#home",
+      "headerLogo": {
+        "src": "/main logo/header-logo-1.webp",
+        "alt": "FireGuard Fire & Safety Solutions"
+      },
+      "footerLogo": {
+        "src": "/main logo/logo.webp",
+        "alt": "FireGuard Fire Safety Solutions"
+      },
+      "metadata": {
+        "title": "FireGuard | Fire Protection & Safety Services",
+        "description": "FireGuard provides fire protection systems, safety equipment, inspections, maintenance, and training for businesses and properties."
+      }
+    },
+    "globalUI": {
+      "loadingText": "Loading FireGuard...",
+      "notFoundText": "Page Not Found"
+    },
+    "Footer": {
+      "copyrightText": "Copyright © 2026 FireGuard Fire Safety Solutions. All rights reserved. Powered By Lestow",
+      "description": "FireGuard delivers reliable fire protection systems, professional safety services and quality equipment to help protect lives, properties and businesses.",
+      "socialLinks": [
+        {
+          "id": "fs1",
+          "icon": "FaFacebookF",
+          "url": "https://www.facebook.com",
+          "label": "Facebook"
+        },
+        {
+          "id": "fs2",
+          "icon": "FaInstagram",
+          "url": "https://www.instagram.com",
+          "label": "Instagram"
+        },
+        {
+          "id": "fs3",
+          "icon": "FaLinkedinIn",
+          "url": "https://www.linkedin.com",
+          "label": "LinkedIn"
+        },
+        {
+          "id": "fs4",
+          "icon": "FaYoutube",
+          "url": "https://www.youtube.com",
+          "label": "YouTube"
+        }
+      ],
+      "quickLinks": [
+        {
+          "id": "ql1",
+          "label": "Home",
+          "url": "#home"
+        },
+        {
+          "id": "ql2",
+          "label": "About Us",
+          "url": "#about"
+        },
+        {
+          "id": "ql3",
+          "label": "Services",
+          "url": "#services"
+        },
+        {
+          "id": "ql4",
+          "label": "Why Choose Us",
+          "url": "#why-choose-us"
+        },
+        {
+          "id": "ql5",
+          "label": "Gallery",
+          "url": "#gallery"
+        },
+        {
+          "id": "ql6",
+          "label": "Testimonials",
+          "url": "#testimonials"
+        },
+        {
+          "id": "ql7",
+          "label": "FAQ",
+          "url": "#faq"
+        },
+        {
+          "id": "ql8",
+          "label": "Contact Us",
+          "url": "#contact"
+        }
+      ],
+      "servicesLinks": [
+        {
+          "id": "sl1",
+          "label": "Fire Protection Systems",
+          "url": "#services"
+        },
+        {
+          "id": "sl2",
+          "label": "Fire Safety Equipment",
+          "url": "#services"
+        },
+        {
+          "id": "sl3",
+          "label": "Fire Detection & Alarms",
+          "url": "#services"
+        },
+        {
+          "id": "sl4",
+          "label": "Inspection & Maintenance",
+          "url": "#services"
+        },
+        {
+          "id": "sl5",
+          "label": "Fire Safety Training",
+          "url": "#services"
+        },
+        {
+          "id": "sl6",
+          "label": "Fire Risk Assessment",
+          "url": "#services"
+        }
+      ],
+      "contactInfo": {
+        "address": "123 Main St, New York, NY, USA",
+        "phone": "+91 XXXXXXXXXX",
+        "email": "info@example.com",
+        "phoneTitle": "Call Us",
+        "emailTitle": "Email Us",
+        "addressTitle": "Office Address"
+      },
+      "labels": {
+        "home": "{brand} home",
+        "tagline": "Prevent. Protect. Prepare.",
+        "follow": "Follow Us",
+        "navigation": "Footer navigation",
+        "about": "About Us",
+        "contact": "Contact Us",
+        "backToTop": "Back To Top"
+      },
+      "aboutLink": {
+        "label": "Learn More About Us",
+        "url": "#about"
+      }
+    }
+  },
+  "categories": {
+    "WedBliss": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "WedBlissHeader2": {
+              "navLinks": [
+                {
+                  "id": "nl-home",
+                  "label": "Home",
+                  "url": "#home"
+                },
+                {
+                  "id": "nl-about",
+                  "label": "About Us",
+                  "url": "#about"
+                },
+                {
+                  "id": "nl-services",
+                  "label": "Our Services",
+                  "url": "#services"
+                },
+                {
+                  "id": "nl-why-choose-us",
+                  "label": "Why Choose Us",
+                  "url": "#why-choose-us"
+                },
+                {
+                  "id": "nl-gallery",
+                  "label": "Gallery",
+                  "url": "#gallery"
+                },
+                {
+                  "id": "nl-testimonials",
+                  "label": "Testimonials",
+                  "url": "#testimonials"
+                },
+                {
+                  "id": "nl-faq",
+                  "label": "FAQ",
+                  "url": "#faq"
+                },
+                {
+                  "id": "nl-contact",
+                  "label": "Contact Us",
+                  "url": "#contact"
+                }
+              ],
+              "contactInfo": {
+                "text": "+1 (000) 000 0000",
+                "url": "tel:+10000000000"
+              },
+              "labels": {
+                "mainNavigation": "Main navigation",
+                "call": "Call FireGuard at {phone}",
+                "openMenu": "Open navigation menu",
+                "mobileNavigation": "Mobile navigation",
+                "closeMenu": "Close navigation menu",
+                "mobileLinks": "Mobile navigation links",
+                "navigation": "Navigation",
+                "getInTouch": "Get In Touch",
+                "callTeam": "Call Our Team",
+                "tagline": "Prevent. Protect. Prepare."
+              }
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "WedBlissHero2": {
+              "settings": {
+                "autoplay": true,
+                "interval": 6500,
+                "speed": 1200
+              },
+              "slides": [
+                {
+                  "id": 1,
+                  "subtitle": "Prevent • Protect • Respond",
+                  "title1": "Fire",
+                  "title2": "Safety",
+                  "description": "Protecting lives and properties with advanced fire safety systems and professional protection solutions.",
+                  "image1": "/hero/slide-1.webp",
+                  "imageAlt": "Fire Safety"
+                },
+                {
+                  "id": 2,
+                  "subtitle": "Advanced Fire Protection",
+                  "title1": "Reliable",
+                  "title2": "Protection",
+                  "description": "Comprehensive fire detection, alarm systems and suppression solutions for safer environments.",
+                  "image1": "/hero/slide-2.webp",
+                  "imageAlt": "Reliable Protection"
+                },
+                {
+                  "id": 3,
+                  "subtitle": "Prepared for Every Challenge",
+                  "title1": "Safety",
+                  "title2": "First",
+                  "description": "Professional safety inspections, equipment maintenance and fire prevention services for your business.",
+                  "image1": "/hero/slide-3.webp",
+                  "imageAlt": "Safety First"
+                }
+              ],
+              "labels": {
+                "section": "FireGuard fire safety solutions",
+                "previous": "Previous slide",
+                "next": "Next slide"
+              }
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "WedBlissAboutUs2": {
+              "subtitle": "Empowering Communities With Advanced Fire Safety Solutions",
+              "title1": "Know More",
+              "title2": "About Us",
+              "description1": "FireGuard helps businesses, organizations, and communities prepare for fire emergencies. We focus on practical fire protection, clear procedures, and the equipment people need when every second counts.",
+              "description2": "From prevention and readiness to training and response, we help teams identify risks, build confidence, and protect the people and places that matter.",
+              "stats": [
+                {
+                  "id": "s1",
+                  "number": "150",
+                  "suffix": "+",
+                  "text": "Clients",
+                  "icon": "FaUsers"
+                },
+                {
+                  "id": "s2",
+                  "number": "4.8",
+                  "suffix": "",
+                  "text": "Review Rating",
+                  "icon": "FaRegCalendarAlt"
+                },
+                {
+                  "id": "s3",
+                  "number": "95",
+                  "suffix": "%",
+                  "text": "Project Success",
+                  "icon": "FaRegCheckCircle"
+                },
+                {
+                  "id": "s4",
+                  "number": "10",
+                  "suffix": "+",
+                  "text": "Years of Experience",
+                  "icon": "FaRegCalendarAlt"
+                }
+              ],
+              "contactCard": {
+                "title": "Safety Assistance",
+                "description": "Contact Our Team",
+                "url": "tel:+10000000000"
+              },
+              "servicesLink": {
+                "label": "Explore Our Services",
+                "url": "#services"
+              },
+              "rating": {
+                "statId": "s2",
+                "max": 5
+              },
+              "experienceStatId": "s4",
+              "imageMain": "/about-firefighter.webp",
+              "imageAlt": "Firefighter in protective gear beside a fire engine",
+              "imageSmall": "/other/about_small.webp"
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "WedBlissServices2": {
+              "subtitle": "OUR FIRE SAFETY SERVICES",
+              "title1": "Complete Fire",
+              "title2": "Protection Solutions",
+              "description": "Protecting lives and properties through reliable fire safety equipment, advanced protection systems and professional safety services.",
+              "services": [
+                {
+                  "id": "s1",
+                  "title": "Fire Protection Systems",
+                  "description": "Advanced fire suppression and sprinkler systems designed to protect residential, commercial and industrial properties.",
+                  "image": "/other/service_protection.webp",
+                  "icon": "FaShieldAlt",
+                  "url": "#contact"
+                },
+                {
+                  "id": "s2",
+                  "title": "Fire Safety Equipment",
+                  "description": "Reliable fire extinguishers, protective equipment and essential firefighting accessories for safer environments.",
+                  "image": "/other/service_equipment.webp",
+                  "icon": "FaFireExtinguisher",
+                  "url": "#contact"
+                },
+                {
+                  "id": "s3",
+                  "title": "Fire Detection & Alarms",
+                  "description": "Advanced smoke detectors, fire alarms and early warning systems to help identify fire hazards.",
+                  "image": "/other/service_alarm.webp",
+                  "icon": "FaBell",
+                  "url": "#contact"
+                },
+                {
+                  "id": "s4",
+                  "title": "Inspection & Maintenance",
+                  "description": "Professional safety inspections, equipment testing and preventive maintenance for dependable fire protection.",
+                  "image": "/other/service_maintenance.webp",
+                  "icon": "FaTools",
+                  "url": "#contact"
+                },
+                {
+                  "id": "s5",
+                  "title": "Fire Safety Training",
+                  "description": "Practical fire safety training, evacuation drills and emergency preparedness programs.",
+                  "image": "/other/service_training.webp",
+                  "icon": "FaUsers",
+                  "url": "#contact"
+                },
+                {
+                  "id": "s6",
+                  "title": "Fire Risk Assessment",
+                  "description": "Detailed fire risk evaluations to identify potential hazards and improve workplace safety.",
+                  "image": "/other/service_assessment.webp",
+                  "icon": "FaClipboardCheck",
+                  "url": "#contact"
+                }
+              ],
+              "labels": {
+                "show": "Show service {number}",
+                "previous": "Previous service",
+                "next": "Next service",
+                "card": "{title}: {description}"
+              }
+            }
+          }
+        },
+        "WhatWeDo": {
+          "variants": {
+            "WedBlissWhatWeDo2": {
+              "subtitle": "WHY CHOOSE FIREGUARD",
+              "title1": "Standing Guard",
+              "title2": "For Your",
+              "title3": "Safety",
+              "description": "Protecting people, property and businesses with dependable fire protection solutions and professional safety services.",
+              "image": "/other/why-choose.webp",
+              "imageAlt": "FireGuard firefighter in protective equipment",
+              "contactLink": {
+                "label": "Talk With Us",
+                "url": "#contact"
+              },
+              "contactCard": {
+                "title": "Safety Assistance",
+                "description": "Contact Our Team",
+                "url": "tel:+10000000000"
+              },
+              "featuresHeading": {
+                "title": "Your Safety,",
+                "accent": "Our Priority."
+              },
+              "features": [
+                {
+                  "id": "p1",
+                  "icon": "FaShieldAlt",
+                  "title": "Reliable Fire Protection",
+                  "description": "Advanced fire prevention and protection systems."
+                },
+                {
+                  "id": "p2",
+                  "icon": "FaUserShield",
+                  "title": "Experienced Professionals",
+                  "description": "Skilled professionals dedicated to your safety."
+                },
+                {
+                  "id": "p3",
+                  "icon": "FaFireExtinguisher",
+                  "title": "Quality Safety Equipment",
+                  "description": "Dependable equipment for effective fire protection."
+                },
+                {
+                  "id": "p4",
+                  "icon": "FaClipboardCheck",
+                  "title": "Safety Inspections",
+                  "description": "Comprehensive inspections and risk assessments."
+                },
+                {
+                  "id": "p5",
+                  "icon": "FaHeadset",
+                  "title": "Dedicated Customer Support",
+                  "description": "Professional assistance whenever you need it."
+                }
+              ]
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "WedBlissGallery2": {
+              "subtitle": "FIREGUARD IN ACTION",
+              "title1": "Protection",
+              "title2": "In Every Moment",
+              "description": "Explore our fire safety operations, professional equipment, emergency preparedness and commitment to protecting lives and properties.",
+              "images": [
+                {
+                  "id": "gal1",
+                  "image": "/other/gallery_1.webp",
+                  "alt": "Professional firefighters during fire safety operations"
+                },
+                {
+                  "id": "gal2",
+                  "image": "/other/gallery_2.webp",
+                  "alt": "Advanced fire suppression and sprinkler systems"
+                },
+                {
+                  "id": "gal3",
+                  "image": "/other/gallery_3.webp",
+                  "alt": "Firefighters conducting emergency response training"
+                },
+                {
+                  "id": "gal4",
+                  "image": "/other/gallery_4.webp",
+                  "alt": "Professional firefighter wearing protective safety equipment"
+                },
+                {
+                  "id": "gal5",
+                  "image": "/other/gallery_5.webp",
+                  "alt": "Industrial fire safety equipment and extinguishers"
+                },
+                {
+                  "id": "gal6",
+                  "image": "/other/gallery_6.webp",
+                  "alt": "Fire safety inspection and system maintenance"
+                },
+                {
+                  "id": "gal7",
+                  "image": "/other/gallery_7.webp",
+                  "alt": "Firefighters participating in emergency preparedness drills"
+                }
+              ],
+              "labels": {
+                "view": "View {image}",
+                "show": "Show image {number}",
+                "previous": "Previous image",
+                "next": "Next image"
+              }
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "WedBlissTestimonials2": {
+              "subtitle": "CLIENT TESTIMONIALS",
+              "title1": "What Our",
+              "title2": "Customers Say",
+              "description": "Discover how FireGuard helps businesses and homeowners create safer environments through reliable fire protection solutions, professional services and dedicated customer support.",
+              "testimonials": [
+                {
+                  "id": "t1",
+                  "name": "Rajesh Sharma",
+                  "location": "Facility Manager, Noida",
+                  "quote": "FireGuard provided excellent fire protection solutions for our commercial building. Their team was professional, knowledgeable and efficient.",
+                  "rating": 5,
+                  "avatar": "/other/testimonial_1.webp"
+                },
+                {
+                  "id": "t2",
+                  "name": "Priya Verma",
+                  "location": "Business Owner, Delhi",
+                  "quote": "The installation process was smooth and well organized. We appreciate their attention to detail and commitment to workplace safety.",
+                  "rating": 5,
+                  "avatar": "/other/testimonial_2.webp"
+                },
+                {
+                  "id": "t3",
+                  "name": "Amit Kapoor",
+                  "location": "Operations Manager, Gurugram",
+                  "quote": "Their fire safety inspection and maintenance services helped us identify important safety improvements across our facility.",
+                  "rating": 5,
+                  "avatar": "/other/testimonial_3.webp"
+                },
+                {
+                  "id": "t4",
+                  "name": "Neha Singh",
+                  "location": "Property Manager, Mumbai",
+                  "quote": "A dependable team with a professional approach. Their fire alarm and detection solutions were exactly what our property needed.",
+                  "rating": 5,
+                  "avatar": "/other/testimonial_4.webp"
+                },
+                {
+                  "id": "t5",
+                  "name": "Vikram Mehta",
+                  "location": "Industrial Manager, Pune",
+                  "quote": "FireGuard delivered quality safety equipment and practical training that helped our employees become better prepared for emergencies.",
+                  "rating": 5,
+                  "avatar": "/other/testimonial_5.webp"
+                },
+                {
+                  "id": "t6",
+                  "name": "Anjali Gupta",
+                  "location": "Administration Head, Bengaluru",
+                  "quote": "Their responsive support and systematic maintenance approach made managing our fire safety requirements much easier.",
+                  "rating": 5,
+                  "avatar": "/other/testimonial_6.webp"
+                }
+              ],
+              "labels": {
+                "previous": "Previous testimonial",
+                "next": "Next testimonial",
+                "rating": "{rating} out of {max} stars"
+              },
+              "maxRating": 5
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "WedBlissFaq2": {
+              "subtitle": "YOUR SAFETY QUESTIONS",
+              "title1": "Frequently Asked",
+              "title2": "Questions",
+              "description": "Find answers to common questions about our fire protection systems, safety equipment, installation and maintenance services.",
+              "image": "/other/faq.webp",
+              "faqs": [
+                {
+                  "id": "faq1",
+                  "question": "What fire safety services does FireGuard provide?",
+                  "answer": "FireGuard offers fire protection systems, fire extinguishers, smoke detection, fire alarms, sprinkler installations, safety inspections, equipment maintenance and fire safety training."
+                },
+                {
+                  "id": "faq2",
+                  "question": "How often should fire safety equipment be inspected?",
+                  "answer": "Inspection frequency depends on the equipment type, manufacturer recommendations and applicable fire safety regulations. Regular professional inspections help ensure equipment remains operational."
+                },
+                {
+                  "id": "faq3",
+                  "question": "Do you install fire protection systems for businesses?",
+                  "answer": "Yes, we provide fire protection solutions for commercial buildings, offices, residential properties, warehouses and industrial facilities based on their specific safety requirements."
+                },
+                {
+                  "id": "faq4",
+                  "question": "Do you provide fire safety training?",
+                  "answer": "Our fire safety training programs cover fire prevention, emergency preparedness, evacuation procedures and the appropriate use of fire safety equipment."
+                },
+                {
+                  "id": "faq5",
+                  "question": "Can you maintain existing fire safety systems?",
+                  "answer": "We provide inspection, testing and preventive maintenance services for existing fire protection systems to help maintain their reliability and performance."
+                },
+                {
+                  "id": "faq6",
+                  "question": "How can I request a fire safety consultation?",
+                  "answer": "You can contact our team through the enquiry form. We will discuss your requirements, assess your property needs and recommend suitable fire protection solutions."
+                }
+              ],
+              "imageAlt": "FireGuard fire safety professional",
+              "imageLabel": "Your Safety Comes First"
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "WedBlissContact2": {
+              "subtitle": "GET IN TOUCH",
+              "title1": "Your Safety,",
+              "title2": "Our Responsibility",
+              "description": "Take the first step towards a safer environment. Connect with our team for professional fire protection solutions and safety consultations.",
+              "contactInfo": {
+                "phoneTitle": "Call Our Team",
+                "phone": "+91 XXXXXXXXXX",
+                "emailTitle": "Email Us",
+                "email": "info@example.com",
+                "addressTitle": "Visit Our Office",
+                "address": "123 Main St, New York, NY, USA"
+              },
+              "form": {
+                "title": "Request A Safety Consultation",
+                "description": "Share your requirements with us and our fire safety team will get in touch.",
+                "buttonText": "Send Enquiry",
+                "fields": {
+                  "fullName": "Full Name",
+                  "email": "Email Address",
+                  "phone": "Contact Number",
+                  "message": "Your Message",
+                  "messagePlaceholder": "Tell us about your requirements..."
+                },
+                "submitting": "Submitting...",
+                "success": "Thank you! Your enquiry has been submitted.",
+                "error": "Unable to submit your enquiry. Please try again."
+              },
+              "image": "/other/contact-firefighter.webp",
+              "mapUrl": "",
+              "imageAlt": "FireGuard fire safety professional"
+            }
+          }
+        }
+      },
+      "templateComponents": {
+        "shared": {
+          "Header": "WedBlissHeader2",
+          "Footer": "WedBlissFooter2"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "HeroSection",
+                "component": "WedBlissHero2"
+              },
+              {
+                "key": "AboutUs",
+                "component": "WedBlissAboutUs2"
+              },
+              {
+                "key": "Services",
+                "component": "WedBlissServices2"
+              },
+              {
+                "key": "WhatWeDo",
+                "component": "WedBlissWhatWeDo2"
+              },
+              {
+                "key": "Gallery",
+                "component": "WedBlissGallery2"
+              },
+              {
+                "key": "Testimonials",
+                "component": "WedBlissTestimonials2"
+              },
+              {
+                "key": "Faq",
+                "component": "WedBlissFaq2"
+              },
+              {
+                "key": "Contact",
+                "component": "WedBlissContact2"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
