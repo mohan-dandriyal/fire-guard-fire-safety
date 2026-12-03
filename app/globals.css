@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 @utility assistance-gradient {
   background-image: linear-gradient(to bottom right, #ff6500, #c80000);
 }

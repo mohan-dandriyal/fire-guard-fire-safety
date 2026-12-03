@@ -13,7 +13,6 @@ gsap.registerPlugin(ScrollTrigger);
 
 export default function Header() {
   const headerRef = useRef<HTMLElement>(null);
-  const containerRef = useRef<HTMLDivElement>(null);
   const logoRef = useRef<HTMLDivElement>(null);
 
   const menuRef = useRef<HTMLDivElement>(null);
@@ -133,14 +132,6 @@ export default function Header() {
             {
               backgroundColor: "#140d09",
               boxShadow: "0 8px 30px rgba(0,0,0,0.25)",
-            },
-            0
-          )
-          .to(
-            containerRef.current,
-            {
-              paddingTop: 12,
-              paddingBottom: 12,
             },
             0
           )
@@ -322,7 +313,6 @@ export default function Header() {
     >
       {/* Main Header */}
       <Container
-        ref={containerRef}
         className="grid min-h-20 grid-cols-[1fr_auto] items-center gap-x-4 py-2 lg:grid-cols-[1fr_auto_1fr] lg:gap-x-8"
       >
         {/* Logo */}
