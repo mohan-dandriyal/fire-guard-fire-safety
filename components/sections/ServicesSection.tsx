@@ -61,6 +61,7 @@ export default function ServicesSection() {
     <section
       id="services"
       aria-labelledby="services-title"
+      style={{ marginBottom: "0px", marginTop: "0px" }}
       className="relative overflow-hidden bg-[#faf8f6] section-spacing"
     >
       <Container>
@@ -250,42 +251,24 @@ export default function ServicesSection() {
           </Swiper>
 
           {/* Slider Controls */}
-          <div className="mt-9 flex items-center justify-between gap-4">
+          <div className="mt-9 flex items-center justify-center gap-2">
+            <button
+              type="button"
+              aria-label={Services.labels.previous}
+              onClick={() => swiper?.slidePrev()}
+              className="grid size-11 place-items-center rounded-full border border-red-700 text-red-700 transition-colors hover:bg-red-700 hover:text-white"
+            >
+              <ArrowLeft size={20} />
+            </button>
 
-            {/* Custom Pagination */}
-            <div className="flex items-center gap-2">
-              {services.map((service, index) => (
-                <button
-                  type="button"
-                  key={service.id}
-                  aria-label={Services.labels.show.replace("{number}", String(index + 1))}
-                  aria-current={activeIndex === index}
-                  onClick={() => swiper?.slideToLoop(index)}
-                  className="size-2 cursor-pointer rounded-full bg-neutral-400/60 transition-colors hover:bg-red-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600"
-                />
-              ))}
-            </div>
-
-            {/* Navigation Buttons */}
-            <div className="flex gap-2">
-              <button
-                type="button"
-                aria-label={Services.labels.previous}
-                onClick={() => swiper?.slidePrev()}
-                className="grid size-11 place-items-center rounded-full border border-red-700 text-red-700 transition-colors hover:bg-red-700 hover:text-white"
-              >
-                <ArrowLeft size={20} />
-              </button>
-
-              <button
-                type="button"
-                aria-label={Services.labels.next}
-                onClick={() => swiper?.slideNext()}
-                className="grid size-11 place-items-center rounded-full border border-red-700 text-red-700 transition-colors hover:bg-red-700 hover:text-white"
-              >
-                <ArrowRight size={20} />
-              </button>
-            </div>
+            <button
+              type="button"
+              aria-label={Services.labels.next}
+              onClick={() => swiper?.slideNext()}
+              className="grid size-11 place-items-center rounded-full border border-red-700 text-red-700 transition-colors hover:bg-red-700 hover:text-white"
+            >
+              <ArrowRight size={20} />
+            </button>
           </div>
         </motion.div>
       </Container>

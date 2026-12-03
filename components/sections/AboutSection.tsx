@@ -191,8 +191,9 @@ export default function AboutSection() {
     <section
       ref={sectionRef}
       id="about"
+       style={{ marginBottom: "0px", marginTop: "0px" }}
       aria-labelledby="about-title"
-      className="section-spacing relative isolate overflow-hidden bg-[#fffaf4] text-[#1d1512]"
+      className="section-spacing relative pt-20 isolate overflow-hidden bg-[#fffaf4] text-[#1d1512]"
     >
       {/* Decorative Background */}
       <div

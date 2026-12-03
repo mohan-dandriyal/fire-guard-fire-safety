@@ -27,6 +27,7 @@ export default function Header() {
   const { navLinks, labels } = HeaderData;
   const { homeUrl, headerLogo } = BrandData;
   const { text: phone, url: phoneUrl } = HeaderData.contactInfo;
+  const [activeUrl, setActiveUrl] = useState(homeUrl);
 
   useEffect(() => {
     const header = headerRef.current;
@@ -34,19 +35,65 @@ export default function Header() {
 
     if (!header || !page) return;
 
+    let frame: number | null = null;
+
+    const updateActiveLink = () => {
+      frame = null;
+      const readingLine = header.offsetHeight + 16;
+      let current = homeUrl;
+      let closestTop = -Infinity;
+      let lastUrl = homeUrl;
+      let lastTop = -Infinity;
+
+      for (const { url } of navLinks) {
+        if (!url.startsWith("#")) continue;
+        const section = document.getElementById(url.slice(1));
+        if (!section) continue;
+
+        const { top } = section.getBoundingClientRect();
+        if (top >= lastTop) {
+          lastTop = top;
+          lastUrl = url;
+        }
+        if (top <= readingLine && top >= closestTop) {
+          closestTop = top;
+          current = url;
+        }
+      }
+
+      const atPageEnd =
+        window.scrollY > 0 &&
+        window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+      setActiveUrl(atPageEnd ? lastUrl : current);
+    };
+
+    const scheduleUpdate = () => {
+      if (frame === null) frame = requestAnimationFrame(updateActiveLink);
+    };
+
     const updateHeight = () => {
       page.style.setProperty("--site-header-height", `${header.offsetHeight}px`);
+      scheduleUpdate();
     };
     updateHeight();
 
     const observer = new ResizeObserver(updateHeight);
     observer.observe(header);
+    observer.observe(page);
+
+    window.addEventListener("scroll", scheduleUpdate, { passive: true });
+    window.addEventListener("resize", scheduleUpdate);
+    window.addEventListener("hashchange", scheduleUpdate);
 
     return () => {
       observer.disconnect();
+      window.removeEventListener("scroll", scheduleUpdate);
+      window.removeEventListener("resize", scheduleUpdate);
+      window.removeEventListener("hashchange", scheduleUpdate);
+      if (frame !== null) cancelAnimationFrame(frame);
       page.style.removeProperty("--site-header-height");
     };
-  }, []);
+  }, [homeUrl, navLinks]);
 
   // Header scroll animation
   useEffect(() => {
@@ -297,11 +344,12 @@ export default function Header() {
               <li key={id} data-header-entry>
                 <a
                   href={url}
-                  className="group relative inline-flex min-h-11 items-center text-xs font-bold uppercase tracking-[0.12em] text-white/90 transition-colors duration-300 hover:text-orange-400"
+                  aria-current={activeUrl === url ? "location" : undefined}
+                  className="group relative inline-flex min-h-11 items-center text-xs font-bold uppercase tracking-[0.12em] text-white/90 transition-colors duration-300 hover:text-orange-400 aria-[current=location]:text-orange-400"
                 >
                   {label}
 
-                  <span className="absolute bottom-1 left-0 h-0.5 w-0 bg-orange-500 transition-all duration-300 group-hover:w-full" />
+                  <span className="absolute bottom-1 left-0 h-0.5 w-0 bg-orange-500 transition-all duration-300 group-hover:w-full group-aria-[current=location]:w-full" />
                 </a>
               </li>
             ))}
@@ -409,7 +457,8 @@ export default function Header() {
                 <a
                   href={url}
                   onClick={closeMenu}
-                  className="group flex items-center justify-between gap-4 py-4 transition-colors duration-300 hover:text-orange-400"
+                  aria-current={activeUrl === url ? "location" : undefined}
+                  className="group flex items-center justify-between gap-4 py-4 transition-colors duration-300 hover:text-orange-400 aria-[current=location]:text-orange-400"
                 >
                   <div className="flex items-center gap-4">
                     <span className="text-xs font-medium text-orange-500/70">

@@ -136,7 +136,7 @@ export default function HeroSection() {
                 <div className="absolute inset-0 -z-10 bg-linear-to-t from-black/70 via-transparent to-black/20" />
 
                 {/* Main Content */}
-                <Container className="grid items-center pt-6 pb-20 lg:grid-cols-[0.9fr_1.1fr]">
+                <Container className="section-padding grid items-center lg:grid-cols-[0.9fr_1.1fr]">
 
                   {/* Firefighter Image Space */}
                   <div className="hidden lg:block" />
@@ -150,7 +150,7 @@ export default function HeroSection() {
                         ? "visible"
                         : "hidden"
                     }
-                    className="relative w-full text-center lg:text-right"
+                    className="relative mb-10 w-full text-center lg:text-right"
                   >
                     {/* Subtitle */}
                     <motion.div

@@ -374,7 +374,6 @@
                 }
               ],
               "labels": {
-                "show": "Show service {number}",
                 "previous": "Previous service",
                 "next": "Next service",
                 "card": "{title}: {description}"

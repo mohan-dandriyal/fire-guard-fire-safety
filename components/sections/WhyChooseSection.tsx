@@ -114,7 +114,7 @@ export default function WhyChooseUsSection() {
     <section
       id="why-choose-us"
       aria-labelledby="why-choose-title"
-      className="section-spacing relative isolate overflow-hidden bg-[#170e0b] text-white"
+      className="section-padding relative isolate overflow-hidden bg-[#170e0b] text-white"
     >
       {/* Background Glow */}
       <div

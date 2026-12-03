@@ -71,7 +71,7 @@ export default function TestimonialsSection() {
         <section
             id="testimonials"
             aria-labelledby="testimonials-title"
-            className="relative overflow-hidden"
+            className="section-padding relative overflow-hidden"
         >
             <Container className="grid items-center gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-12">
 

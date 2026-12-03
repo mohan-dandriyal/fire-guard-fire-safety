@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { BrandData } from "@/types/template.type";
+import "@fontsource-variable/dm-sans";
 import "./globals.css";
 
 export const metadata: Metadata = BrandData.metadata;
