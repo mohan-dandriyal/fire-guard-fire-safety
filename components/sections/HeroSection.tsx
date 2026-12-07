@@ -68,7 +68,7 @@ export default function HeroSection() {
     <section
       id="home"
       aria-label={Hero.labels.section}
-      className="relative isolate grid min-h-[calc(55dvh+80px)] min-w-0 overflow-hidden bg-[#100b09] text-white sm:min-h-[calc(100dvh-var(--site-header-height,91px))] lg:min-h-[90vh]"
+      className="relative isolate grid min-h-[calc(55dvh+80px)] min-w-0 overflow-hidden bg-background text-white sm:min-h-[calc(100dvh-var(--site-header-height,91px))] lg:min-h-[90vh]"
     >
       <Swiper
         ref={swiperRef}

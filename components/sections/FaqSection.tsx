@@ -80,7 +80,7 @@ export default function FaqSection() {
       <ShieldCheck
         aria-hidden="true"
         strokeWidth={0.5}
-        className="pointer-events-none absolute -right-32 top-10 -z-10 size-[500px] rotate-12 text-red-600/[0.035]"
+        className="pointer-events-none absolute -right-32 top-10 -z-10 size-[500px] rotate-12 text-flame/[0.035]"
       />
 
       <Container className="grid items-start gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-12">
@@ -186,14 +186,14 @@ export default function FaqSection() {
                     aria-expanded={isActive}
                     aria-controls={`faq-answer-${faq.id}`}
                     onClick={() => toggleFaq(index)}
-                    className="group flex w-full cursor-pointer items-center gap-4 px-4 py-2.5 text-left focus-visible:outline-2 focus-visible:outline-red-600 md:gap-5 md:px-5 md:py-3"
+                    className="group flex w-full cursor-pointer items-center gap-4 px-4 py-2.5 text-left focus-visible:outline-2 focus-visible:outline-flame md:gap-5 md:px-5 md:py-3"
                   >
                     {/* Question */}
                     <span
                       className={`flex-1 text-sm font-semibold leading-relaxed transition-colors duration-300 md:text-base ${
                         isActive
-                          ? "text-red-600"
-                          : "group-hover:text-red-600"
+                          ? "text-flame"
+                          : "group-hover:text-flame"
                       }`}
                     >
                       {faq.question}
@@ -212,7 +212,7 @@ export default function FaqSection() {
                       className={`grid size-9 shrink-0 place-items-center rounded-full transition-colors duration-300 md:size-10 ${
                         isActive
                           ? "bg-linear-to-br from-red-600 to-orange-600 text-white"
-                          : "border border-neutral-400/30 text-red-600"
+                          : "border border-neutral-400/30 text-flame"
                       }`}
                     >
                       {isActive ? (

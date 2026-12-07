@@ -62,7 +62,7 @@ export default function ServicesSection() {
       id="services"
       aria-labelledby="services-title"
       style={{ marginBottom: "0px", marginTop: "0px" }}
-      className="relative overflow-hidden bg-[#faf8f6] section-spacing"
+      className="relative overflow-hidden bg-surface section-spacing"
     >
       <Container>
 
@@ -72,7 +72,7 @@ export default function ServicesSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: reduceMotion ? 0 : 0.8, ease: EASE }}
-          className="mx-auto mb-8 max-w-[800px] text-[#170e0b]"
+          className="mx-auto mb-8 max-w-[800px]"
         >
           <SectionHeader
             id="services-title"
@@ -256,7 +256,7 @@ export default function ServicesSection() {
               type="button"
               aria-label={Services.labels.previous}
               onClick={() => swiper?.slidePrev()}
-              className="grid size-11 place-items-center rounded-full border border-red-700 text-red-700 transition-colors hover:bg-red-700 hover:text-white"
+              className="grid size-11 place-items-center rounded-full border border-flame/60 text-flame transition-colors hover:bg-red-700 hover:text-white"
             >
               <ArrowLeft size={20} />
             </button>
@@ -265,7 +265,7 @@ export default function ServicesSection() {
               type="button"
               aria-label={Services.labels.next}
               onClick={() => swiper?.slideNext()}
-              className="grid size-11 place-items-center rounded-full border border-red-700 text-red-700 transition-colors hover:bg-red-700 hover:text-white"
+              className="grid size-11 place-items-center rounded-full border border-flame/60 text-flame transition-colors hover:bg-red-700 hover:text-white"
             >
               <ArrowRight size={20} />
             </button>

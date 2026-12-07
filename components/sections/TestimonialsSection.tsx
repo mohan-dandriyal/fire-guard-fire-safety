@@ -102,7 +102,7 @@ export default function TestimonialsSection() {
                             type="button"
                             aria-label={Testimonials.labels.previous}
                             onClick={() => swiperRef.current?.slidePrev()}
-                            className="group grid size-12 cursor-pointer place-items-center rounded-md border border-red-600 text-red-600 transition-colors duration-300 hover:bg-red-600 hover:text-white"
+                            className="group grid size-12 cursor-pointer place-items-center rounded-md border border-flame/60 text-flame transition-colors duration-300 hover:bg-red-600 hover:text-white"
                         >
                             <ArrowUp
                                 size={21}
@@ -114,7 +114,7 @@ export default function TestimonialsSection() {
                             type="button"
                             aria-label={Testimonials.labels.next}
                             onClick={() => swiperRef.current?.slideNext()}
-                            className="group grid cursor-pointer size-12 place-items-center rounded-md border border-red-600 text-red-600 transition-colors duration-300 hover:bg-red-600 hover:text-white"
+                            className="group grid cursor-pointer size-12 place-items-center rounded-md border border-flame/60 text-flame transition-colors duration-300 hover:bg-red-600 hover:text-white"
                         >
                             <ArrowDown
                                 size={21}
@@ -264,7 +264,7 @@ export default function TestimonialsSection() {
                                                 size={30}
                                                 strokeWidth={1.5}
                                                 className={`absolute right-4 top-4 transition-colors duration-700 ${isActive
-                                                        ? "fill-red-600/15 text-red-600"
+                                                        ? "fill-red-600/15 text-flame"
                                                         : "fill-neutral-400/10 text-neutral-400/40"
                                                     }`}
                                             />

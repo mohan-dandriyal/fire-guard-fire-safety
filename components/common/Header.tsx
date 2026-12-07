@@ -130,7 +130,7 @@ export default function Header() {
           .to(
             headerRef.current,
             {
-              backgroundColor: "#140d09",
+              backgroundColor: getComputedStyle(document.documentElement).getPropertyValue("--background").trim(),
               boxShadow: "0 8px 30px rgba(0,0,0,0.25)",
             },
             0
@@ -309,7 +309,7 @@ export default function Header() {
   return (
     <header
       ref={headerRef}
-      className="sticky top-0 z-50 w-full border-b border-[#d18152]/25 bg-[#20130d] text-[#fff4e9]"
+      className="sticky top-0 z-50 w-full border-b border-[#d18152]/25 bg-surface text-[#fff4e9]"
     >
       {/* Main Header */}
       <Container
@@ -402,7 +402,7 @@ export default function Header() {
         aria-label={labels.mobileNavigation}
         aria-hidden={!isOpen}
         inert={!isOpen}
-        className="invisible fixed top-0 -right-full z-70 flex h-dvh w-full max-w-[380px] flex-col overflow-y-auto border-l border-orange-500/20 bg-[#20130d] shadow-2xl lg:hidden"
+        className="invisible fixed top-0 -right-full z-70 flex h-dvh w-full max-w-[380px] flex-col overflow-y-auto border-l border-orange-500/20 bg-surface shadow-2xl lg:hidden"
       >
         {/* Menu Header */}
         <div className="flex items-center justify-between border-b border-white/10 px-6 py-5">

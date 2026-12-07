@@ -161,7 +161,7 @@ export default function ContactSection() {
     <section
       id="contact"
       aria-labelledby="contact-title"
-      className="section-spacing relative isolate overflow-hidden bg-[#170e0b] text-white"
+      className="section-spacing relative isolate overflow-hidden bg-surface text-white"
     >
       {/* Background Gradient */}
       <div

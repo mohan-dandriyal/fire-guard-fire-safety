@@ -21,7 +21,11 @@
       "notFoundText": "Page Not Found"
     },
     "Footer": {
-      "copyrightText": "Copyright © 2026 FireGuard Fire Safety Solutions. All rights reserved. Powered By Lestow",
+      "copyrightText": "Copyright © 2026 FireGuard Fire Safety Solutions. All rights reserved. Powered By",
+      "creditLink": {
+        "label": "Lestow",
+        "url": "https://www.lestow.com/"
+      },
       "description": "FireGuard delivers reliable fire protection systems, professional safety services and quality equipment to help protect lives, properties and businesses.",
       "socialLinks": [
         {

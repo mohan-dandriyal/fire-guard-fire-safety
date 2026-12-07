@@ -74,6 +74,7 @@ export default function Footer() {
     quickLinks,
     contactInfo,
     copyrightText,
+    creditLink,
   } = FooterData;
 
   const reduceMotion = useReducedMotion();
@@ -110,7 +111,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="relative isolate overflow-hidden">
+    <footer className="relative isolate overflow-hiddena">
 
 
       <Container>
@@ -121,7 +122,7 @@ export default function Footer() {
           initial={reduceMotion ? false : "hidden"}
           whileInView="visible"
           viewport={{ once: true, amount: 0.15 }}
-          className="grid gap-8 py-10 my-3 md:my-4 md:grid-cols-2 md:py-12 lg:my-5 lg:grid-cols-[0.8fr_1.7fr_1fr] lg:py-14"
+          className="grid gap-8 py-10 md:grid-cols-2 md:py-12 lg:my-5 lg:grid-cols-[0.8fr_1.7fr_1fr] lg:py-14"
         >
 
           {/* Left: Brand and Social Links */}
@@ -133,7 +134,7 @@ export default function Footer() {
               {...BrandData.footerLogo}
             />
 
-            <p className="mt-3 text-xs font-semibold uppercase tracking-[0.16em] text-red-600">
+            <p className="mt-3 text-xs font-semibold uppercase tracking-[0.16em] text-flame">
               {labels.tagline}
             </p>
 
@@ -190,7 +191,7 @@ export default function Footer() {
                   <li key={link.id}>
                     <Link
                       href={link.url}
-                      className="group relative inline-block text-sm font-semibold transition-colors duration-300 hover:text-red-600"
+                      className="group relative inline-block text-sm font-semibold transition-colors duration-300 hover:text-flame"
                     >
                       {link.label}
 
@@ -218,7 +219,7 @@ export default function Footer() {
 
               <Link
                 href={aboutLink.url}
-                className="group mt-5 inline-flex items-center gap-2 text-sm font-semibold text-red-600"
+                className="group mt-5 inline-flex items-center gap-2 text-sm font-semibold text-flame"
               >
                 {aboutLink.label}
 
@@ -255,7 +256,7 @@ export default function Footer() {
                     key={item.id}
                     className="group flex items-start gap-3"
                   >
-                    <div className="grid size-10 shrink-0 place-items-center rounded-md bg-red-600/10 text-red-600 transition-colors duration-300 group-hover:bg-red-600 group-hover:text-white">
+                    <div className="grid size-10 shrink-0 place-items-center rounded-md bg-red-600/10 text-flame transition-colors duration-300 group-hover:bg-red-600 group-hover:text-white">
                       <Icon size={18} strokeWidth={1.8} />
                     </div>
 
@@ -268,7 +269,7 @@ export default function Footer() {
                       {item.href ? (
                         <a
                           href={item.href}
-                          className="mt-1 block break-all text-sm font-medium transition-colors duration-300 hover:text-red-600"
+                          className="mt-1 block break-all text-sm font-medium transition-colors duration-300 hover:text-flame"
                         >
                           {item.value}
                         </a>
@@ -299,8 +300,14 @@ export default function Footer() {
           className="flex flex-col items-center justify-between gap-5 border-t border-neutral-400/20 py-3 sm:flex-row"
         >
 
-          <p className="text-center text-xs leading-6 opacity-65 sm:text-left md:text-sm">
-            {copyrightText}
+          <p className="text-center text-xs leading-6 text-muted sm:text-left md:text-sm">
+            {copyrightText}{" "}
+            <a
+              href={creditLink.url}
+              className="font-semibold text-flame underline underline-offset-2 hover:text-orange-300 focus-visible:outline-2 focus-visible:outline-offset-2"
+            >
+              {creditLink.label}
+            </a>
           </p>
 
           {/* Back to top */}

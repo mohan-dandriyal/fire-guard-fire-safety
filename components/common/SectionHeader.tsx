@@ -21,7 +21,7 @@ export default function SectionHeader({
   tone = "red",
 }: SectionHeaderProps) {
   const centered = align === "center";
-  const accentColor = tone === "orange" ? "text-orange-500" : "text-red-600";
+  const accentColor = tone === "orange" ? "text-orange-500" : "text-flame";
 
   return (
     <header className={centered ? "text-center" : undefined}>

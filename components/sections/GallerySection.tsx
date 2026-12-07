@@ -237,7 +237,7 @@ export default function GallerySection() {
               type="button"
               onClick={prevSlide}
               aria-label={Gallery.labels.previous}
-              className="grid size-11 cursor-pointer place-items-center rounded-full border border-red-600 text-red-600 transition-colors hover:bg-red-600 hover:text-white"
+              className="grid size-11 cursor-pointer place-items-center rounded-full border border-flame/60 text-flame transition-colors hover:bg-red-600 hover:text-white"
             >
               <ArrowLeft size={20} />
             </button>
@@ -251,7 +251,7 @@ export default function GallerySection() {
                   onClick={() => setActiveIndex(index)}
                   aria-label={Gallery.labels.show.replace("{number}", String(index + 1))}
                   aria-current={activeIndex === index}
-                  className="size-2 cursor-pointer rounded-full bg-neutral-400/60 transition-colors hover:bg-red-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600"
+                  className="size-2 cursor-pointer rounded-full bg-neutral-400/60 transition-colors hover:bg-red-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-flame"
                 />
               ))}
             </div>
@@ -260,7 +260,7 @@ export default function GallerySection() {
               type="button"
               onClick={nextSlide}
               aria-label={Gallery.labels.next}
-              className="grid size-11 cursor-pointer place-items-center rounded-full border border-red-600 text-red-600 transition-colors hover:bg-red-600 hover:text-white"
+              className="grid size-11 cursor-pointer place-items-center rounded-full border border-flame/60 text-flame transition-colors hover:bg-red-600 hover:text-white"
             >
               <ArrowRight size={20} />
             </button>

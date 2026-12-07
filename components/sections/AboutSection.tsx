@@ -193,12 +193,12 @@ export default function AboutSection() {
       id="about"
        style={{ marginBottom: "0px", marginTop: "0px" }}
       aria-labelledby="about-title"
-      className="section-spacing relative pt-20 isolate overflow-hidden bg-[#fffaf4] text-[#1d1512]"
+      className="section-spacing relative pt-20 isolate overflow-hidden bg-surface"
     >
       {/* Decorative Background */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-48 -top-48 -z-10 size-[500px] rounded-full border-[60px] border-[#a83a0c]/[0.025]"
+        className="pointer-events-none absolute -right-48 -top-48 -z-10 size-[500px] rounded-full border-[60px] border-orange-400/5"
       />
 
       <Container className="grid items-stretch gap-6 lg:grid-cols-[2fr_3fr] lg:gap-10">
@@ -206,7 +206,7 @@ export default function AboutSection() {
         {/* Left Side Image */}
         <div
           ref={imageWrapperRef}
-          className="group relative min-h-80 overflow-hidden bg-[#20130d] lg:min-h-[460px]"
+          className="group relative min-h-80 overflow-hidden bg-raised lg:min-h-[460px]"
         >
           {/* Main Image */}
           <div
@@ -225,7 +225,7 @@ export default function AboutSection() {
           {/* Image Gradient */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-linear-to-t from-[#20130d]/45 via-transparent to-transparent"
+            className="pointer-events-none absolute inset-0 bg-linear-to-t from-raised/45 via-transparent to-transparent"
           />
 
           {/* Animated Image Reveal Overlay */}
@@ -324,7 +324,7 @@ export default function AboutSection() {
                       ? undefined
                       : fadeUp
                   }
-                  className="group flex flex-wrap items-center justify-center gap-2 overflow-hidden bg-[#f2e8dd] px-4 py-4 text-sm"
+                  className="group flex flex-wrap items-center justify-center gap-2 overflow-hidden bg-raised px-4 py-4 text-sm"
                 >
                   <motion.span
                     whileHover={
@@ -342,7 +342,7 @@ export default function AboutSection() {
                   >
                     <Star
                       size={18}
-                      className="fill-[#a83a0c] text-[#a83a0c]"
+                      className="fill-orange-400 text-orange-400"
                       aria-hidden="true"
                     />
                   </motion.span>
@@ -351,7 +351,7 @@ export default function AboutSection() {
                     {reviewRating.number}/{rating.max}
                   </strong>
 
-                  <span className="text-[#53453c]">
+                  <span className="text-muted">
                     {reviewRating.text}
                   </span>
                 </motion.div>
@@ -361,7 +361,7 @@ export default function AboutSection() {
             {/* About Description */}
             <motion.div
               variants={containerVariants}
-              className="space-y-3 text-sm leading-7 text-[#53453c] md:text-base"
+              className="space-y-3 text-sm leading-7 text-muted md:text-base"
             >
               {/* Experience */}
               {experience && (
@@ -385,10 +385,10 @@ export default function AboutSection() {
                       duration: prefersReducedMotion ? 0 : 0.8,
                       ease: EASE,
                     }}
-                    className="h-[3px] w-7 shrink-0 origin-left bg-[#a83a0c]"
+                    className="h-[3px] w-7 shrink-0 origin-left bg-orange-400"
                   />
 
-                  <p className="font-bold text-[#a83a0c]">
+                  <p className="font-bold text-orange-400">
                     {experience.number}
                     {experience.suffix}{" "}
                     {experience.text}
@@ -429,7 +429,7 @@ export default function AboutSection() {
               >
                 <Link
                   href={servicesLink.url}
-                  className="group relative isolate inline-flex min-h-11 items-center gap-3 overflow-hidden bg-[#20130d] px-5 text-sm font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a83a0c]"
+                  className="group relative isolate inline-flex min-h-11 items-center gap-3 overflow-hidden bg-raised px-5 text-sm font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-400"
                 >
                   {/* Animated Button Background */}
                   <span
