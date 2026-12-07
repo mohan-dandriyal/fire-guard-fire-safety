@@ -129,7 +129,7 @@
       ],
       "contactInfo": {
         "address": "123 Main St, New York, NY, USA",
-        "phone": "++1 (000) 000 0000",
+        "phone": "++1 0000000000",
         "email": "info@xyz.com",
         "phoneTitle": "Call Us",
         "emailTitle": "Email Us",
@@ -616,7 +616,7 @@
               "description": "Take the first step towards a safer environment. Connect with our team for professional fire protection solutions and safety consultations.",
               "contactInfo": {
                 "phoneTitle": "Call Our Team",
-                "phone": "++1 (000) 000 0000",
+                "phone": "+1 0000000000",
                 "emailTitle": "Email Us",
                 "email": "info@xyz.com",
                 "addressTitle": "Visit Our Office",
