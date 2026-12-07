@@ -129,8 +129,8 @@
       ],
       "contactInfo": {
         "address": "123 Main St, New York, NY, USA",
-        "phone": "+91 XXXXXXXXXX",
-        "email": "info@example.com",
+        "phone": "++1 (000) 000 0000",
+        "email": "info@xyz.com",
         "phoneTitle": "Call Us",
         "emailTitle": "Email Us",
         "addressTitle": "Office Address"
@@ -616,9 +616,9 @@
               "description": "Take the first step towards a safer environment. Connect with our team for professional fire protection solutions and safety consultations.",
               "contactInfo": {
                 "phoneTitle": "Call Our Team",
-                "phone": "+91 XXXXXXXXXX",
+                "phone": "++1 (000) 000 0000",
                 "emailTitle": "Email Us",
-                "email": "info@example.com",
+                "email": "info@xyz.com",
                 "addressTitle": "Visit Our Office",
                 "address": "123 Main St, New York, NY, USA"
               },
